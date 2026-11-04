@@ -7,7 +7,7 @@
 **Circle Progress** is a pure-CSS circular component library built with FSCSS `@define`.  
 It uses `conic-gradient`, CSS masks, and custom properties — no JavaScript required for rendering.
 
-Compatible with **FSCSS v1.1.15+** (when `@define` shipped). Examples use the **1.2.1** runtime.
+Compatible with **FSCSS v1.1.15+** (when `@define` shipped). Examples use the **1.2.6** runtime.
 We are using runtime only for those examples
 
 ---
@@ -23,10 +23,6 @@ HTML Example:
 
 **2. Import the module**
 
-```css
-/* classic init */
-@import(exec(_init circle-progress))
-```
 
 ```css
 /* or selective / wildcard (1.1.16+) */
