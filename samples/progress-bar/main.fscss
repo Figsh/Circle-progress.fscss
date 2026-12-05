@@ -1,0 +1,56 @@
+
+@import((*) from circle-progress)
+
+@progress-root()
+
+body{
+  bg: #232323;
+  center: both;
+}
+
+@circle-progress(#progress)
+
+@event range(r){
+   if r <= 10{
+      return: #ba0606;
+   }
+   el-if r <= 25{
+      return: #ff2803
+   }
+   el-if r <= 40{
+      return: #f98a4d
+   }
+   el-if r <= 65{
+      return: #ddd039
+   }
+   el-if r <= 75{
+      return: #9aad31
+   }
+   el-if r <= 88{
+      return: #3cd103
+   }
+   el-if r <= 95{
+      return: #2f9b3b
+   }
+   el{
+     return: #00ff00;
+   }
+}
+
+
+.p-0{
+  @progress-range(0)
+  --progress-color-arc: #f00;
+  --progress-color-glow: #f00;
+}
+
+@arr range[ count(100, 1)]
+
+.p-@arr.range[]{
+   $range: @arr.range[];
+   @progress-range($range!)
+   --progress-color-arc: @event.range($range!);
+   --progress-color-glow: @event.range($range!);
+   
+}
+
